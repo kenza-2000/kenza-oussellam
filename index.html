@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Kenza Oussellam</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="accueil">
+        <h1>Kenza Oussellam</h1>
+        <p>Étudiante en développement web</p>
+    </section>
+
+    <section id="apropos">
+        <h2>À propos</h2>
+        <p>
+            Je suis étudiante passionnée par le développement web et
+            l'apprentissage des technologies HTML, CSS et JavaScript.
+        </p>
+    </section>
+
+    <section id="competences">
+        <h2>Compétences</h2>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Responsive Design</li>
+        </ul>
+    </section>
+
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div id="liste-projets"></div>
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <form id="contactForm">
+
+            <label for="nom">Nom</label>
+            <input type="text" id="nom">
+
+            <label for="email">Email</label>
+            <input type="email" id="email">
+
+            <label for="message">Message</label>
+            <textarea id="message"></textarea>
+
+            <button type="submit">Envoyer</button>
+
+        </form>
+
+        <p id="resultat"></p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Kenza Oussellam</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
